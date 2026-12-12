@@ -1,36 +1,55 @@
 # 知序 · Zhixu
 
-**从笔记里的一个问题，展开几条不同的学习路线。**
+**一段笔记，两条思路。** 从「下游变慢，为什么上游也会卡住？」出发，沿着代码和生活类比分别追问。
 
-[免登录体验 · Live demo](https://alt-s25.github.io/zhixu-showcase/)　·　[AI 对话地图](https://alt-s25.github.io/zhixu-showcase/#map)　·　[学习社区](https://alt-s25.github.io/zhixu-showcase/#community)
+**One note, two paths.** Why can one slow service stall the whole system? Explore a code example and a cafeteria analogy side by side.
 
-知序把学习规划、笔记和练习放进一个工作区。演示版使用虚拟学生「林小序」的示例资料，无需邀请码。界面为中文。
+**[▶ 免登录体验 · Live demo](https://alt-s25.github.io/zhixu-showcase/)**　 ·　[打开对话地图 · Open the map](https://alt-s25.github.io/zhixu-showcase/#map)　 ·　[分支如何工作 · Engineering notes](BRANCHES.md)
 
-Zhixu brings study plans, notes and practice together. Explore a sample student workspace in Chinese without signing in. The AI map uses scripted replies.
+> 知序是一个学生团队项目。公开演示使用虚构的学习记录，界面为中文，AI 回复为预设示例。
+>
+> A student team project. The demo has a Chinese interface, fictional study records and scripted AI replies.
 
-## 用一分钟试试 · Quick tour
+## 一分钟体验 · A one-minute tour
 
-1. 打开[笔记书房](https://alt-s25.github.io/zhixu-showcase/#notes)，找到《服务雪崩与熔断》。如果下游变慢，为什么上游也会卡住？
-2. 在[对话地图](https://alt-s25.github.io/zhixu-showcase/#map)里，分别点开代码示例和食堂排队的类比。拖动卡片，再沿着第二条分支看看重试为什么会放大流量。
-3. 在[学习规划](https://alt-s25.github.io/zhixu-showcase/#planner)里安排一次复习，切换周历、任务表和甘特图。
+1. **[笔记书房 · Notes](https://alt-s25.github.io/zhixu-showcase/#notes)**　打开《服务雪崩与熔断》，读一读最后的复盘问题。
 
-## 界面预览 · Screenshots
+   Open the note on cascading failures and circuit breakers. Look for the question at the end.
+2. **[AI 对话地图 · Conversation map](https://alt-s25.github.io/zhixu-showcase/#map)**　对比代码和食堂出票机的例子，再点「为什么不能一直重试？」。
 
-以下为开发阶段截图，演示版布局会略有不同。
+   Compare the code and the cafeteria example. Follow the second branch to see why retries can make a slowdown worse.
+3. **[学习规划 · Planner](https://alt-s25.github.io/zhixu-showcase/#planner)**　把复习任务拖进周历，切换到甘特图查看安排。
 
-[![项目协作全景，选择 Java 后端查看职责和技术](screenshots/careers.png)](https://alt-s25.github.io/zhixu-showcase/#careers)
+   Drag a task onto the weekly calendar, then switch to the Gantt chart.
 
-[![学习社区里的示例帖子](screenshots/community.jpg)](https://alt-s25.github.io/zhixu-showcase/#community)
+## 十个入口 · Explore the workspace
 
-## 演示边界 · Demo limits
+| 学习与资料 · Study | 工具与交流 · Tools |
+| --- | --- |
+| [学习工作台 · Dashboard](https://alt-s25.github.io/zhixu-showcase/#home) | [学习规划 · Planner](https://alt-s25.github.io/zhixu-showcase/#planner) |
+| [笔记书房 · Notes](https://alt-s25.github.io/zhixu-showcase/#notes) | [AI 对话地图 · Conversation map](https://alt-s25.github.io/zhixu-showcase/#map) |
+| [算法练习 · Algorithms](https://alt-s25.github.io/zhixu-showcase/#algorithms) | [职业与技术认知 · Tech roles](https://alt-s25.github.io/zhixu-showcase/#careers) |
+| [公开资源中心 · Resource library](https://alt-s25.github.io/zhixu-showcase/#catalog) | [个人资料库 · My files](https://alt-s25.github.io/zhixu-showcase/#resources) |
+| [GitHub 项目展厅 · Project gallery](https://alt-s25.github.io/zhixu-showcase/#gallery) | [学习社区 · Community](https://alt-s25.github.io/zhixu-showcase/#community) |
 
-部分改动保存在当前浏览器中。文件仅在本次页面会话中使用，刷新即清除。请使用示例文件，避免输入私人信息。社区互动为本地模拟，AI 不调用真实模型。
+[![项目协作全景 · Explore how developers work together](screenshots/careers.png)](https://alt-s25.github.io/zhixu-showcase/#careers)
 
-Some edits stay in your browser. Files are temporary and disappear on reload. Use sample files only. Community interactions are simulated locally.
+<details>
+<summary>查看社区截图 · See the community preview</summary>
 
-## 技术选型 · Stack
+[![学习社区的示例帖子 · Sample community posts](screenshots/community.jpg)](https://alt-s25.github.io/zhixu-showcase/#community)
 
-- 交互演示 / Interactive demo — Vue 3, TypeScript, Vite, Tiptap, Vue Flow
-- 正式版后端 / Private backend — Java 21, Spring Boot, PostgreSQL, Docker
+</details>
 
-[第三方素材与依赖 · Credits](CREDITS.md)
+## 技术与数据 · Technology and data
+
+| | 实现 · Implementation |
+| --- | --- |
+| 公开演示 · Public demo | Vue 3, TypeScript, Vite, Tiptap, Vue Flow · GitHub Pages |
+| 正式版 · Full application | Java 21, Spring Boot, PostgreSQL, Docker · 私有源码 / Private source |
+
+部分修改会保留在浏览器中。上传文件刷新即清除，社区互动仅在本地模拟。请使用示例文件，避免输入个人信息。可用「重置演示」清除本地改动。
+
+Some edits persist in your browser. Temporary uploads disappear on refresh, and community interactions are simulated locally. Use sample files only. Choose **重置演示** to reset your changes.
+
+[素材与依赖 · Credits](CREDITS.md)　 ·　[ALT-s25](https://github.com/ALT-s25)
