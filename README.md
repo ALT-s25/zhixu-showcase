@@ -6,9 +6,9 @@
 
 **[▶ 免登录体验 · Live demo](https://alt-s25.github.io/zhixu-showcase/)**　 ·　[打开对话地图 · Open the map](https://alt-s25.github.io/zhixu-showcase/#map)　 ·　[分支如何工作 · Engineering notes](BRANCHES.md)
 
-> 知序是一个学生团队项目。公开演示使用虚构的学习记录，界面为中文，AI 回复为预设示例。
+> 知序是我在校期间独立开发的学习空间。公开演示使用虚构的学习记录，界面为中文，AI 回复为预设示例。
 >
-> A student team project. The demo has a Chinese interface, fictional study records and scripted AI replies.
+> I built Zhixu independently as a student. The demo has a Chinese interface, fictional study records and scripted AI replies.
 
 ## 一分钟体验 · A one-minute tour
 
